@@ -1,15 +1,15 @@
 <h1 align="center">墨染星云</h1>
 
 <p align="center">
-  <em>广东 · 持续构建中</em>
+  <em>中国广东 · 持续构建中</em>
 </p>
 
 <p align="center">
   <a href="https://github.com/starwk2026">
-    <img src="https://img.shields.io/badge/GitHub-starwk2026-181717?style=flat&logo=github" alt="GitHub">
+    <img src="https://img.shields.io/badge/GitHub-starwk2026-181717?style=flat&logo=github" height="20" alt="GitHub">
   </a>
-  <img src="https://komarev.com/ghpvc/?username=starwk2026&label=Profile%20views&color=4c8eda&style=flat" alt="Profile views">
-  <img src="https://img.shields.io/github/followers/starwk2026?style=flat&color=4c8eda" alt="Followers">
+  <img src="https://komarev.com/ghpvc/?username=starwk2026&label=Profile%20views&color=4c8eda&style=flat" height="20" alt="Profile views">
+  <img src="https://img.shields.io/github/followers/starwk2026?style=flat&color=4c8eda" height="20" alt="Followers">
 </p>
 
 ---
@@ -25,14 +25,40 @@
 - 正在推进：内容整理中，近期会陆续补充公开项目
 - 仓库说明：所有实验性代码都保持可运行，跑不通的不放出来
 
+### 技术栈
+
+<!-- 想显示技能图标，把下面这两行注释符号去掉，并把 i= 后面换成你真正会的技术
+     可用名称见 https://skillicons.dev ，英文小写，逗号分隔 -->
+<!--
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,javascript,react,nodejs,git&theme=dark&perline=8" alt="Tech Stack">
+</p>
+-->
+
+*技能图标待补充，在你确定主线技术栈后填入*
+
 ### 数据概览
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=starwk2026&show_icons=true&theme=gruvbox&hide_border=true" alt="GitHub Stats">
-  <img height="160" src="https://streak-stats.demolab.com?user=starwk2026&theme=gruvbox&hide_border=true" alt="Streak">
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=starwk2026&show_icons=true&hide=stars,prs&theme=gruvbox&hide_border=true" alt="GitHub Stats">
+</p>
+
+<p align="center">
+  <img height="150" src="https://streak-stats.demolab.com?user=starwk2026&theme=gruvbox&hide_border=true" alt="Streak">
 </p>
 
 <p align="center"><sub>指标不等于熟练度，仅供参考</sub></p>
+
+---
+
+<details>
+<summary>更多实验项目（点击展开）</summary>
+
+<br>
+
+暂无公开项目，正在陆续整理中。
+
+</details>
 
 ---
 
