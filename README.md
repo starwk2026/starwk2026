@@ -56,7 +56,8 @@
 
 <br>
 
-暂无公开项目，正在陆续整理中。
+🔍 **GitHub 中文雷达** — 搜项目 / 搜技能 / 看热门榜单 / README 一键中文化  
+在线演示：https://starwk2026.github.io/Githubtrend/ · 源码：https://github.com/starwk2026/Githubtrend
 
 </details>
 
